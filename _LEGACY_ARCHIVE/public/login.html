@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>DRAFFIQ AI – התחברות</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
+  <meta name="description" content="התחברות ורישום ל-DRAFFIQ AI" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --primary: #111827;
+      --primary-hover: #000000;
+      --accent: #0066cc;
+      --accent-hover: #0052a3;
+      --bg-light: #f3f5f9;
+      --bg-white: #ffffff;
+      --border-color: #e5e7eb;
+      --text-dark: #111827;
+      --text-light: #6b7280;
+      --success: #10b981;
+      --error: #ef4444;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+      --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+      --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Heebo', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+    }
+
+    .container {
+      display: flex;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .auth-card {
+      background: var(--bg-white);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      width: 100%;
+      max-width: 420px;
+      padding: 40px;
+    }
+
+    .auth-header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 10px;
+    }
+
+    .auth-header p {
+      color: var(--text-light);
+      font-size: 14px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: var(--text-dark);
+    }
+
+    input[type="email"],
+    input[type="password"],
+    input[type="text"] {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-family: inherit;
+      transition: all 0.2s ease;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus,
+    input[type="text"]:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgb(0 102 204 / 0.1);
+    }
+
+    input::placeholder {
+      color: var(--text-light);
+    }
+
+    .password-toggle {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      color: var(--text-light);
+      font-size: 18px;
+      background: none;
+      border: none;
+      padding: 8px;
+    }
+
+    .password-wrapper {
+      position: relative;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: var(--radius-md);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: white;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      background-color: var(--primary-hover);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      border: 1px solid var(--border-color);
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background-color: #e8eef5;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      margin: 30px 0;
+      gap: 15px;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background-color: var(--border-color);
+    }
+
+    .divider-text {
+      font-size: 13px;
+      color: var(--text-light);
+      white-space: nowrap;
+    }
+
+    .google-signin {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+
+    .error-message {
+      padding: 12px;
+      background-color: rgb(254 242 242);
+      border: 1px solid rgb(252 165 165);
+      border-radius: var(--radius-md);
+      color: var(--error);
+      font-size: 13px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .error-message.show {
+      display: block;
+    }
+
+    .success-message {
+      padding: 12px;
+      background-color: rgb(240 253 244);
+      border: 1px solid rgb(134 239 172);
+      border-radius: var(--radius-md);
+      color: var(--success);
+      font-size: 13px;
+      margin-bottom: 20px;
+      display: none;
+    }
+
+    .success-message.show {
+      display: block;
+    }
+
+    .form-switch {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 14px;
+      color: var(--text-light);
+    }
+
+    .form-switch a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .form-switch a:hover {
+      text-decoration: underline;
+    }
+
+    #login-form {
+      display: none;
+    }
+
+    #signup-form {
+      display: block;
+    }
+
+    .loading {
+      display: none;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .spinner {
+      width: 20px;
+      height: 20px;
+      border: 3px solid var(--border-color);
+      border-top-color: var(--accent);
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+      display: inline-block;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    @media (max-width: 640px) {
+      .auth-card {
+        padding: 30px 20px;
+      }
+
+      .logo {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <div class="logo">🛰️ DRAFFIQ</div>
+        <p id="auth-subtitle">התחברות לחשבון שלך</p>
+      </div>
+
+      <div id="error-message" class="error-message"></div>
+      <div id="success-message" class="success-message"></div>
+      <div class="loading" id="loading"><div class="spinner"></div></div>
+
+      <!-- Login Form -->
+      <form id="login-form">
+        <div class="form-group">
+          <label for="login-email">אימייל</label>
+          <input 
+            type="email" 
+            id="login-email" 
+            name="email" 
+            placeholder="your@email.com" 
+            required 
+            aria-label="אימייל"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">סיסמה</label>
+          <div class="password-wrapper">
+            <input 
+              type="password" 
+              id="login-password" 
+              name="password" 
+              placeholder="••••••••" 
+              required 
+              aria-label="סיסמה"
+            />
+            <button type="button" class="password-toggle" onclick="togglePassword('login-password')">
+              👁️
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">התחברות</button>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signup-form">
+        <div class="form-group">
+          <label for="signup-name">שם מלא</label>
+          <input 
+            type="text" 
+            id="signup-name" 
+            name="name" 
+            placeholder="שמך המלא" 
+            required 
+            aria-label="שם מלא"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-email">אימייל</label>
+          <input 
+            type="email" 
+            id="signup-email" 
+            name="email" 
+            placeholder="your@email.com" 
+            required 
+            aria-label="אימייל"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-password">סיסמה (8+ תווים, אות גדולה, אות קטנה, מספר)</label>
+          <div class="password-wrapper">
+            <input 
+              type="password" 
+              id="signup-password" 
+              name="password" 
+              placeholder="••••••••" 
+              minlength="8" 
+              required 
+              aria-label="סיסמה"
+            />
+            <button type="button" class="password-toggle" onclick="togglePassword('signup-password')">
+              👁️
+            </button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="signup-confirm">אישור סיסמה</label>
+          <div class="password-wrapper">
+            <input 
+              type="password" 
+              id="signup-confirm" 
+              name="confirm" 
+              placeholder="••••••••" 
+              required 
+              aria-label="אישור סיסמה"
+            />
+            <button type="button" class="password-toggle" onclick="togglePassword('signup-confirm')">
+              👁️
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary">רישום</button>
+      </form>
+
+      <div class="divider">
+        <span class="divider-text">או</span>
+      </div>
+
+      <!-- Google Sign In -->
+      <div class="google-signin">
+        <div id="g_id_onload"
+             data-client_id="YOUR_GOOGLE_CLIENT_ID"
+             data-callback="handleCredentialResponse">
+        </div>
+        <div class="g_id_signin" data-type="standard"></div>
+      </div>
+
+      <!-- Form Switch -->
+      <div class="form-switch">
+        <span id="switch-text">אין לך חשבון? <a onclick="toggleForm()">רישום</a></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="/login.js" defer></script>
+</body>
+</html>
