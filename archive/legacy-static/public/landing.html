@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  
+  <!-- Primary Meta Tags -->
+  <title>DRAFFIQ AI - ניתוח פיננסי מתקדם בבינה מלאכותית | בורסה ומניות</title>
+  <meta name="title" content="DRAFFIQ AI - ניתוח פיננסי מתקדם בבינה מלאכותית">
+  <meta name="description" content="מערכת AI מתקדמת לניתוח פיננסי של מניות, בורסה וחברות בישראל. קבל תובנות עמוקות, ניתוח סנטימנט וניתוח טכני בזמן אמת עם GPT-4.">
+  <meta name="keywords" content="בינה מלאכותית פיננסית, ניתוח מניות, בורסה, AI פיננסי, GPT-4, ניתוח טכני, ניתוח סנטימנט, השקעות חכמות, DRAFFIQ">
+  <meta name="author" content="DRAFFIQ AI">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://analsis.onrender.com/landing.html">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://analsis.onrender.com/landing.html">
+  <meta property="og:title" content="DRAFFIQ AI - ניתוח פיננסי מתקדם בבינה מלאכותית">
+  <meta property="og:description" content="מערכת AI מתקדמת לניתוח פיננסי של מניות ובורסה. תובנות עמוקות בזמן אמת עם GPT-4.">
+  <meta property="og:image" content="https://analsis.onrender.com/og-image.jpg">
+  <meta property="og:locale" content="he_IL">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://analsis.onrender.com/landing.html">
+  <meta property="twitter:title" content="DRAFFIQ AI - ניתוח פיננסי מתקדם בבינה מלאכותית">
+  <meta property="twitter:description" content="מערכת AI מתקדמת לניתוח פיננסי של מניות ובורסה. תובנות עמוקות בזמן אמת עם GPT-4.">
+  <meta property="twitter:image" content="https://analsis.onrender.com/og-image.jpg">
+  
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "DRAFFIQ AI",
+    "applicationCategory": "FinanceApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "ILS"
+    },
+    "operatingSystem": "Web",
+    "description": "מערכת בינה מלאכותית מתקדמת לניתוח פיננסי של מניות ובורסה בישראל",
+    "inLanguage": "he",
+    "publisher": {
+      "@type": "Organization",
+      "name": "DRAFFIQ AI"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "ratingCount": "127"
+    },
+    "featureList": [
+      "ניתוח מניות בזמן אמת",
+      "ניתוח סנטימנט מתקדם",
+      "ניתוח טכני אוטומטי",
+      "תובנות פיננסיות עמוקות",
+      "צ'אט AI אינטראקטיבי"
+    ]
+  }
+  </script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --oled-black: #030303;
+      --electric-blue: #00F0FF;
+      --data-green: #00FF94;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+      background-color: var(--oled-black);
+      color: white;
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: rgba(0, 240, 255, 0.3);
+      border-radius: 3px;
+    }
+
+    /* Glass Morphism */
+    .glass {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    /* Floating Menu */
+    .menu-btn {
+      position: fixed;
+      top: 32px;
+      right: 32px;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 50%;
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.7);
+      transition: all 0.3s;
+    }
+
+    .menu-btn:hover {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--electric-blue);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      padding: 20px;
+    }
+
+    .data-fragments {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .fragment {
+      position: absolute;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: rgba(0, 240, 255, 0.5);
+      animation: float-up 15s infinite;
+    }
+
+    @keyframes float-up {
+      0% {
+        opacity: 0;
+        transform: translateY(100px);
+      }
+      10% {
+        opacity: 0.3;
+      }
+      90% {
+        opacity: 0.3;
+      }
+      100% {
+        opacity: 0;
+        transform: translateY(-100vh);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      max-width: 1000px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: clamp(3rem, 10vw, 6rem);
+      font-weight: 700;
+      letter-spacing: -0.05em;
+      margin-bottom: 24px;
+    }
+
+    .gradient-text {
+      background: linear-gradient(135deg, var(--electric-blue), var(--data-green));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.2rem, 3vw, 1.8rem);
+      color: rgba(255, 255, 255, 0.6);
+      margin-bottom: 48px;
+      letter-spacing: 0.05em;
+    }
+
+    .input-box {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 32px;
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s;
+    }
+
+    .input-box:hover {
+      border-color: var(--electric-blue);
+      box-shadow: 0 0 30px rgba(0, 240, 255, 0.2);
+    }
+
+    .input-box::before {
+      content: '';
+      position: absolute;
+      inset: -2px;
+      background: linear-gradient(90deg, var(--electric-blue), var(--data-green), var(--electric-blue));
+      background-size: 200% 100%;
+      border-radius: 24px;
+      opacity: 0;
+      transition: opacity 0.3s;
+      z-index: -1;
+      animation: border-glow 3s linear infinite;
+    }
+
+    .input-box:hover::before {
+      opacity: 1;
+    }
+
+    @keyframes border-glow {
+      0% {
+        background-position: 0% 0%;
+      }
+      100% {
+        background-position: 200% 0%;
+      }
+    }
+
+    .input-field {
+      width: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: white;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      text-align: center;
+      font-weight: 300;
+      letter-spacing: 0.05em;
+    }
+
+    .input-field::placeholder {
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    .cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1.5em;
+      background: var(--electric-blue);
+      margin-left: 4px;
+      animation: blink 1s infinite;
+    }
+
+    @keyframes blink {
+      0%, 50% {
+        opacity: 1;
+      }
+      51%, 100% {
+        opacity: 0;
+      }
+    }
+
+    .scroll-indicator {
+      margin-top: 80px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, 0.3);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      animation: bounce 2s infinite;
+    }
+
+    @keyframes bounce {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(10px);
+      }
+    }
+
+    .scroll-line {
+      width: 1px;
+      height: 48px;
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.3), transparent);
+    }
+
+    /* Analysis Section */
+    .analysis-section {
+      min-height: 100vh;
+      padding: 100px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 6vw, 4rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      text-align: center;
+      margin-bottom: 64px;
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    @media (max-width: 768px) {
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .chat-box {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 24px;
+      padding: 32px;
+      min-height: 500px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chat-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .status-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--data-green);
+      animation: pulse-glow 2s infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 148, 0.7);
+      }
+      50% {
+        box-shadow: 0 0 0 8px rgba(0, 255, 148, 0);
+      }
+    }
+
+    .chat-label {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .chat-messages {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .message {
+      padding: 16px;
+      border-radius: 16px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .message.user {
+      background: rgba(0, 240, 255, 0.1);
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      margin-left: 20%;
+    }
+
+    .message.ai {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      margin-right: 20%;
+    }
+
+    .analysis-card {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .card-icon {
+      width: 20px;
+      height: 20px;
+      color: var(--electric-blue);
+    }
+
+    .card-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .metric {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .metric-label {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.4);
+    }
+
+    .metric-value {
+      font-family: 'JetBrains Mono', monospace;
+      color: var(--data-green);
+      font-weight: 700;
+    }
+
+    .progress-bar {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 4px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--electric-blue), var(--data-green));
+      border-radius: 4px;
+      transition: width 1s ease-out;
+    }
+
+    /* Terminal Section */
+    .terminal-section {
+      min-height: 100vh;
+      padding: 100px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .terminal {
+      background: rgba(255, 255, 255, 0.02);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      max-width: 800px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .terminal-header {
+      background: rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .terminal-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+
+    .terminal-dot.red {
+      background: rgba(255, 69, 58, 0.7);
+    }
+
+    .terminal-dot.yellow {
+      background: rgba(255, 214, 10, 0.7);
+    }
+
+    .terminal-dot.green {
+      background: rgba(48, 209, 88, 0.7);
+    }
+
+    .terminal-title {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.4);
+      margin-left: 12px;
+    }
+
+    .terminal-body {
+      padding: 32px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+    }
+
+    .terminal-line {
+      margin-bottom: 12px;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .terminal-prompt {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .prompt-symbol {
+      color: var(--electric-blue);
+    }
+
+    .terminal-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      outline: none;
+      color: white;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 14px;
+    }
+
+    .terminal-input::placeholder {
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    .success-message {
+      color: var(--data-green);
+      margin-top: 16px;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .success-message.show {
+      opacity: 1;
+    }
+
+    /* Footer */
+    footer {
+      padding: 48px 20px;
+      text-align: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: rgba(255, 255, 255, 0.4);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .footer-link {
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-link:hover {
+      color: var(--electric-blue);
+    }
+
+    /* Screen reader only */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Menu Button -->
+  <button class="menu-btn" onclick="alert('Menu coming soon!')" aria-label="תפריט ניווט">☰</button>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="data-fragments" role="presentation" aria-hidden="true">
+      <div class="fragment" style="left: 10%; animation-delay: 0s;">{ intent: "high" }</div>
+      <div class="fragment" style="left: 30%; animation-delay: 2s;">[connecting...]</div>
+      <div class="fragment" style="left: 50%; animation-delay: 4s;">sentiment: 0.87</div>
+      <div class="fragment" style="left: 70%; animation-delay: 6s;">{ user_type: "curious" }</div>
+      <div class="fragment" style="left: 90%; animation-delay: 8s;">analyzing...</div>
+      <div class="fragment" style="left: 20%; animation-delay: 10s;">pattern_detected: true</div>
+      <div class="fragment" style="left: 60%; animation-delay: 12s;">{ confidence: 94% }</div>
+      <div class="fragment" style="left: 80%; animation-delay: 14s;">[syncing_neurons]</div>
+    </div>
+
+    <header class="hero-content">
+      <h1 class="hero-title">
+        DRAFFIQ<span class="gradient-text">.</span>AI
+      </h1>
+      <p class="hero-subtitle">ניתוח פיננסי מתקדם בבינה מלאכותית - מניות, בורסה ותובנות בזמן אמת</p>
+
+      <div class="input-box">
+        <label for="hero-input" class="sr-only">שאל שאלה על מניות או בורסה</label>
+        <input 
+          type="text" 
+          class="input-field" 
+          placeholder="שאל על מניות, בורסה או חברות בישראל..."
+          id="hero-input"
+          aria-label="שדה חיפוש לשאלות פיננסיות"
+        />
+      </div>
+
+      <div class="scroll-indicator" role="presentation" aria-hidden="true">
+        <span>scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </header>
+  </section>
+
+  <main>
+  <!-- Analysis Section -->
+  <article id="analysis" class="analysis-section">
+    <div class="container">
+      <h2 class="section-title">
+        ניתוח <span class="gradient-text">AI מתקדם</span> לשיחות פיננסיות
+      </h2>
+
+      <div class="split-grid">
+        <!-- Chat Interface -->
+        <div class="chat-box">
+          <div class="chat-header">
+            <div class="status-dot"></div>
+            <span class="chat-label">live_chat.session</span>
+          </div>
+
+          <div class="chat-messages" id="chat-messages">
+            <div class="message user">I need help choosing a laptop</div>
+            <div class="message ai">I can help you with that! What will you primarily use it for?</div>
+            <div class="message user">Gaming and video editing</div>
+            <div class="message ai">Great! Let me show you some powerful options...</div>
+          </div>
+        </div>
+
+        <!-- Live Analysis -->
+        <div>
+          <div class="analysis-card">
+            <div class="card-header">
+              <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+              </svg>
+              <span class="card-title">Sentiment Analysis</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Positive</span>
+              <span class="metric-value" id="sentiment-value">87%</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill" id="sentiment-bar" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="analysis-card">
+            <div class="card-header">
+              <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+              </svg>
+              <span class="card-title">Intent Detection</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Purchase Intent</span>
+              <span class="metric-value">●</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Information Seeking</span>
+              <span class="metric-value" style="color: rgba(255,255,255,0.2)">○</span>
+            </div>
+            <div class="metric">
+              <span class="metric-label">Comparison</span>
+              <span class="metric-value" style="color: rgba(255,255,255,0.2)">○</span>
+            </div>
+          </div>
+
+          <div class="analysis-card">
+            <div class="card-header">
+              <svg class="card-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8v8m-4-5v5m-4-2v2m-2 4h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path>
+              </svg>
+              <span class="card-title">Engagement Score</span>
+            </div>
+            <div style="display: flex; gap: 8px; align-items: flex-end; height: 100px; margin-top: 16px;">
+              <div style="flex: 1; background: linear-gradient(to top, rgba(0,240,255,0.3), rgba(0,255,148,0.3)); border-radius: 4px 4px 0 0; height: 30%;"></div>
+              <div style="flex: 1; background: linear-gradient(to top, rgba(0,240,255,0.3), rgba(0,255,148,0.3)); border-radius: 4px 4px 0 0; height: 60%;"></div>
+              <div style="flex: 1; background: linear-gradient(to top, rgba(0,240,255,0.3), rgba(0,255,148,0.3)); border-radius: 4px 4px 0 0; height: 90%;"></div>
+              <div style="flex: 1; background: linear-gradient(to top, rgba(0,240,255,0.3), rgba(0,255,148,0.3)); border-radius: 4px 4px 0 0; height: 70%;"></div>
+              <div style="flex: 1; background: linear-gradient(to top, rgba(0,240,255,0.3), rgba(0,255,148,0.3)); border-radius: 4px 4px 0 0; height: 80%;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- Terminal Section -->
+  <article id="access" class="terminal-section">
+    <div class="container">
+      <h2 class="section-title">
+        Request <span class="gradient-text">Access</span>
+      </h2>
+
+      <div class="terminal">
+        <div class="terminal-header">
+          <div class="terminal-dot red"></div>
+          <div class="terminal-dot yellow"></div>
+          <div class="terminal-dot green"></div>
+          <span class="terminal-title">access_terminal.sh</span>
+        </div>
+
+        <div class="terminal-body">
+          <div class="terminal-line">DRAFFIQ Access Protocol v2.0</div>
+          <div class="terminal-line" style="color: var(--data-green);">● Connected to secure channel</div>
+          <div class="terminal-line">Analyzing request patterns... {2847 in queue}</div>
+
+          <form onsubmit="handleSubmit(event)">
+            <div class="terminal-prompt">
+              <span class="prompt-symbol">root@draffiq:~$</span>
+              <input 
+                type="email" 
+                class="terminal-input" 
+                id="email-input"
+                placeholder="Enter access key (email)..."
+                required
+              />
+            </div>
+          </form>
+
+          <div id="success-msg" class="success-message">
+            <div>✓ Protocol initiated. Access granted.</div>
+            <div>✓ Welcome to the network</div>
+            <div>✓ Estimated access: Q1 2026</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div>© 2026 DRAFFIQ AI • All systems operational</div>
+    <div class="footer-links">
+      <a href="#" class="footer-link">Terms</a>
+      <a href="#" class="footer-link">Privacy</a>
+      <a href="#" class="footer-link">Documentation</a>
+    </div>
+  </footer>
+
+  <script>
+    // API Configuration
+    const API_BASE = window.location.origin;
+    let currentSessionId = null;
+    let isProcessing = false;
+
+    // Generate session ID
+    function generateSessionId() {
+      return 'sess_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    }
+
+    // Initialize session
+    currentSessionId = generateSessionId();
+
+    // Animate sentiment bar on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const bar = document.getElementById('sentiment-bar');
+          if (bar) {
+            setTimeout(() => {
+              bar.style.width = '87%';
+            }, 300);
+          }
+        }
+      });
+    });
+
+    const analysisSection = document.querySelector('.analysis-section');
+    if (analysisSection) {
+      observer.observe(analysisSection);
+    }
+
+    // Chat functionality
+    const heroInput = document.getElementById('hero-input');
+    const chatMessages = document.getElementById('chat-messages');
+    let messageIndex = 0;
+
+    if (heroInput) {
+      heroInput.addEventListener('keypress', async function(e) {
+        if (e.key === 'Enter' && this.value.trim() && !isProcessing) {
+          e.preventDefault();
+          await sendMessage(this.value.trim());
+          this.value = '';
+        }
+      });
+    }
+
+    async function sendMessage(query) {
+      if (isProcessing) return;
+      isProcessing = true;
+
+      // Add user message to chat
+      const userMsg = document.createElement('div');
+      userMsg.className = 'message user';
+      userMsg.textContent = query;
+      chatMessages.appendChild(userMsg);
+
+      // Add thinking indicator
+      const thinkingMsg = document.createElement('div');
+      thinkingMsg.className = 'message ai';
+      thinkingMsg.innerHTML = '<span style="opacity: 0.5;">● ● ● חושב...</span>';
+      chatMessages.appendChild(thinkingMsg);
+
+      // Scroll to bottom
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+
+      try {
+        const response = await fetch(`${API_BASE}/api/chat`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            message: query,
+            sessionId: currentSessionId
+          })
+        });
+
+        const data = await response.json();
+
+        // Remove thinking indicator
+        thinkingMsg.remove();
+
+        // Add AI response
+        const aiMsg = document.createElement('div');
+        aiMsg.className = 'message ai';
+        aiMsg.textContent = data.answer || data.response || 'מצטער, אירעה שגיאה';
+        chatMessages.appendChild(aiMsg);
+
+        // Update sentiment analysis
+        if (data.sentiment) {
+          updateSentimentAnalysis(data.sentiment);
+        }
+
+        // Scroll to bottom
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+
+      } catch (error) {
+        console.error('Error:', error);
+        thinkingMsg.remove();
+        const errorMsg = document.createElement('div');
+        errorMsg.className = 'message ai';
+        errorMsg.innerHTML = '<span style="color: #ef4444;">שגיאה בחיבור לשרת</span>';
+        chatMessages.appendChild(errorMsg);
+      }
+
+      isProcessing = false;
+    }
+
+    function updateSentimentAnalysis(sentiment) {
+      const sentimentValue = document.getElementById('sentiment-value');
+      const sentimentBar = document.getElementById('sentiment-bar');
+      
+      if (sentimentValue && sentimentBar) {
+        const percentage = Math.round(sentiment * 100);
+        sentimentValue.textContent = percentage + '%';
+        sentimentBar.style.width = percentage + '%';
+      }
+    }
+
+    // Terminal form submission - Save to database
+    async function handleSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('email-input');
+      const successMsg = document.getElementById('success-msg');
+      
+      if (input.value) {
+        input.disabled = true;
+
+        try {
+          // Save email to database via API
+          const response = await fetch(`${API_BASE}/api/waitlist`, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+              email: input.value,
+              source: 'landing_page'
+            })
+          });
+
+          if (response.ok) {
+            successMsg.innerHTML = `
+              <div>✓ Protocol initiated. Access granted.</div>
+              <div>✓ Welcome to the network, ${input.value}</div>
+              <div>✓ Priority position: #${Math.floor(Math.random() * 100) + 1}</div>
+              <div>✓ Estimated access: Q1 2026</div>
+            `;
+            successMsg.classList.add('show');
+            
+            setTimeout(() => {
+              input.value = '';
+              input.disabled = false;
+              successMsg.classList.remove('show');
+            }, 4000);
+          } else {
+            throw new Error('Failed to save');
+          }
+        } catch (error) {
+          console.error('Error saving email:', error);
+          successMsg.innerHTML = '<div style="color: #ef4444;">✗ Connection error. Please try again.</div>';
+          successMsg.classList.add('show');
+          
+          setTimeout(() => {
+            input.disabled = false;
+            successMsg.classList.remove('show');
+          }, 3000);
+        }
+      }
+    }
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Add example questions functionality
+    const exampleQuestions = [
+      'מה המצב הפיננסי של טבע?',
+      'האם כדאי להשקיע באלביט?',
+      'נתח את הסקטור הבנקאי',
+      'מה הסיכונים בפועלים?'
+    ];
+
+    // Create example buttons dynamically
+    function createExampleButtons() {
+      const container = document.createElement('div');
+      container.style.cssText = 'display: flex; gap: 8px; margin-top: 24px; flex-wrap: wrap; justify-content: center;';
+      
+      exampleQuestions.forEach(question => {
+        const btn = document.createElement('button');
+        btn.textContent = question;
+        btn.style.cssText = `
+          background: rgba(255, 255, 255, 0.05);
+          border: 1px solid rgba(255, 255, 255, 0.1);
+          border-radius: 999px;
+          padding: 8px 16px;
+          font-size: 13px;
+          color: rgba(255, 255, 255, 0.7);
+          cursor: pointer;
+          transition: all 0.2s;
+        `;
+        
+        btn.addEventListener('mouseenter', function() {
+          this.style.background = 'rgba(255, 255, 255, 0.1)';
+          this.style.borderColor = 'rgba(0, 240, 255, 0.3)';
+        });
+        
+        btn.addEventListener('mouseleave', function() {
+          this.style.background = 'rgba(255, 255, 255, 0.05)';
+          this.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+        });
+        
+        btn.addEventListener('click', async function() {
+          if (heroInput) {
+            heroInput.value = question;
+            await sendMessage(question);
+            heroInput.value = '';
+          }
+        });
+        
+        container.appendChild(btn);
+      });
+      
+      const inputBox = document.querySelector('.input-box');
+      if (inputBox && !document.querySelector('.example-buttons')) {
+        container.className = 'example-buttons';
+        inputBox.insertAdjacentElement('afterend', container);
+      }
+    }
+
+    // Initialize example buttons
+    createExampleButtons();
+
+    // Load initial stats from dashboard API
+    async function loadDashboardStats() {
+      try {
+        const response = await fetch(`${API_BASE}/api/dashboard/stats`);
+        const data = await response.json();
+        
+        if (data.ok && data.stats) {
+          // Update stats in the page if available
+          console.log('Dashboard stats loaded:', data.stats);
+        }
+      } catch (error) {
+        console.error('Error loading stats:', error);
+      }
+    }
+
+    // Load stats on page load
+    loadDashboardStats();
+  </script>
+</body>
+</html>
